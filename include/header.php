@@ -8,6 +8,13 @@ require_once __DIR__ . '/../functions/functions.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
     <title><?= isset($pageTitle) ? $pageTitle : 'Фейерверк - Агентство организации праздников'; ?></title>
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yunisovayana.github.io/feyerverk/">
+    <meta property="og:title" content="Фейерверк — Организация праздников под ключ">
+    <meta property="og:description" content="Детские дни рождения, свадьбы и корпоративы. Идеи декора, чек-листы и спецпредложения для подписчиков канала.">
+    <meta property="og:image" content="https://yunisovayana.github.io/feyerverk/assets/media/og/home-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="<?= isset($pageDescription) ? $pageDescription : 'Организация праздников под ключ'; ?>">
     <meta name="description" content="<?= isset($pageDescription) ? $pageDescription : 'Организация праздников под ключ'; ?>">
     <!-- <title>Фейерверк – Агентство праздников</title> -->
     <link rel="stylesheet" href="/prazdnik/localhost/assets/style/style.css">
